@@ -1,0 +1,239 @@
+/* ====================================== 
+
+    PCSW ADMIN UI FOR SLIDER BUILDER
+
+ ====================================== */
+
+.pcsw-slider-builder{
+    margin-top:20px;
+}
+
+/* ====================================== 
+
+        PCSW ADMIN UI FOR TABS 
+
+ ====================================== */
+
+.pcsw-tab-wrapper{
+    border-bottom: none;
+}
+
+.pcsw-tab-wrapper .nav-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    border-top-left-radius:4px;
+    border-top-right-radius:4px;
+    padding:10px;
+}
+.pcsw-tab-wrapper .nav-tab .dashicons {
+    font-size: 14px;
+    width: 14px;
+    height: 14px;
+    line-height: 14px;
+    vertical-align: inherit;
+}
+.pcsw-tab-wrapper .nav-tab.nav-tab-active {
+    background: var(--wp-admin-theme-color);
+    border-color: var(--wp-admin-theme-color);
+    color: #fff;
+}
+.pcsw-tab-wrapper .nav-tab.nav-tab-active .dashicons {
+    color: #fff;
+}
+.pcsw-tab-wrapper .nav-tab:not(.nav-tab-active):hover {
+    color: var(--wp-admin-theme-color);
+}
+.pcsw-tab-wrapper .nav-tab:not(.nav-tab-active):hover .dashicons {
+    color: var(--wp-admin-theme-color);
+}
+
+/* ======================================
+
+PCSW ADMIN UI FOR PRODUCTS SLIDER SETTINGS 
+
+====================================== */
+
+#pcsw-tab-content{
+    margin-bottom:20px;
+}
+#pcsw-product-settings{
+    border:1px solid #cfcfd7;
+    margin-bottom:20px;
+    border-radius:4px;
+    background: #FFF;
+}
+
+.pcsw-is-hidden {
+    display: none !important;
+}
+
+/* ======================================
+
+PCSW ADMIN UI FOR COMMON SETTINGS 
+
+====================================== */
+
+.pcsw-section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding:20px;
+    border-bottom:1px solid #cfcfd7;
+    background: #f1f7fd;
+}
+.pcsw-section-heading-icon {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    font-size: 16px;
+    line-height: 20px;
+    color:#265ab1;
+}
+#poststuff .pcsw-section-heading-content h2 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    line-height: 24px;
+    color:#265ab1;
+    padding:0;
+}
+.pcsw-section-heading-content p, .pcsw-section-sub-heading-content p {
+    margin: 0;
+    color:#50575e;
+    font-size: 13px;
+    line-height: 20px;
+}
+.pcsw-section-sub-heading{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px; 
+    margin-bottom: 15px;
+    padding: 20px;
+    background: #f1f7fd;
+    border-bottom: 1px solid #cfcfd7;
+}
+.pcsw-section-sub-heading-icon {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    font-size:20px;
+    line-height: 20px;
+    color:#265ab1;
+}
+.pcsw-section-sub-heading-content h3{
+    margin: 0 0 4px;
+    font-size: 16px;
+    line-height: 24px;
+    color:#265ab1;
+    font-weight:700;
+}
+.pcsw-settings-panel{
+    border:1px solid #cfcfd7;
+    padding-bottom: 20px;
+    width:100%;
+}
+
+/* ======================================
+
+PCSW ADMIN UI FOR PRODUCTS & CATEGORY SLIDER SETTINGS
+
+====================================== */
+
+.pcsw-product-settings-grid, .pcsw-category-settings-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding:20px;
+}
+#pcsw-product-source, #pcsw-product-orderby, #pcsw-product-limit, 
+#pcsw-category-source, #pcsw-category-orderby, #pcsw-category-limit {
+    width:100%;
+    max-width: 100%;
+}
+
+/* ======================================
+
+PCSW ADMIN UI FOR CATEGORY SLIDER SETTINGS 
+
+====================================== */
+
+.pcsw-section-sub-heading-category-filtering{
+    border-top:1px solid #cfcfd7;
+    margin:20px 0;
+}
+
+/* ======================================
+
+PCSW ADMIN UI FOR PRODUCT, CATEGORY & SHARED SETTINGS 
+
+====================================== */
+
+.pcsw-table .pcsw-product-selection th, 
+.pcsw-table .pcsw-category-selection th,
+.pcsw-table .pcsw-category-filtering th{
+    padding-left:25px;
+}
+.pcsw-table .pcsw-product-selection td,
+.pcsw-table .pcsw-category-selection td,
+.pcsw-table .pcsw-category-filtering td{
+    padding-right:25px;
+}
+.pcsw-table .pcsw-product-selection th, .pcsw-table .pcsw-category-filtering th,
+.pcsw-table .pcsw-category-selection th, .pcsw-table .pcsw-product-selection td,
+.pcsw-table .pcsw-category-filtering td, .pcsw-table .pcsw-category-selection td{
+    padding-top: 12px;
+    padding-bottom: 12px;
+    width:50%;
+}
+
+/* ======================================
+
+PCSW ADMIN UI FOR CATEGORY SLIDER SETTINGS  
+
+====================================== */
+
+#pcsw-category-settings{
+    border:1px solid #cfcfd7;
+    border-radius:4px;
+    margin-bottom:20px;
+    background: #FFF;
+}
+
+@media screen and (max-width: 782px) {
+
+    .pcsw-table .pcsw-product-selection th, .pcsw-table .pcsw-category-selection th
+    {
+        width: auto;
+        padding:20px 20px 0 20px;
+    }
+    .pcsw-table .pcsw-product-selection td, .pcsw-table .pcsw-category-selection td,
+    .pcsw-table .pcsw-category-filtering td{
+        padding-left:20px;
+        padding-right:20px;
+        width:auto;
+    }
+    .pcsw-table .pcsw-category-filtering th{
+        padding-left: 20px;
+    }
+    .pcsw-table .pcsw-category-filtering td{
+        padding-right: 20px;
+    }
+    .pcsw-table .pcsw-category-filtering th, .pcsw-table .pcsw-category-filtering td
+    {
+        display:table-cell;
+        vertical-align: middle;
+    }
+    #pcsw-product-source, #pcsw-product-orderby, #pcsw-product-limit, #pcsw-product-exclude-ids{
+        width:100%;
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 399px) {
+  .pcsw-settings-panel {
+    width: 90%;
+  }
+}
